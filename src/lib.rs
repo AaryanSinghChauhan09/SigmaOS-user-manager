@@ -111,6 +111,20 @@ impl UserDb {
         self.groups.len()
     }
 
+    /// All users, ordered by username for deterministic output.
+    pub fn users(&self) -> Vec<User> {
+        let mut v: Vec<User> = self.users.values().cloned().collect();
+        v.sort_by(|a, b| a.username.cmp(&b.username));
+        v
+    }
+
+    /// All groups, ordered by name for deterministic output.
+    pub fn groups(&self) -> Vec<Group> {
+        let mut v: Vec<Group> = self.groups.values().cloned().collect();
+        v.sort_by(|a, b| a.name.cmp(&b.name));
+        v
+    }
+
     pub fn remove_user(&mut self, username: &str) -> Result<(), UserError> {
         let user = self
             .users
