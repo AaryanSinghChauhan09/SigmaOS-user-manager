@@ -82,7 +82,8 @@ impl UserDb {
         if !self.users.contains_key(username) {
             return Err(UserError::UserNotFound(username.to_string()));
         }
-        let group = self.groups
+        let group = self
+            .groups
             .get_mut(group_name)
             .ok_or_else(|| UserError::GroupNotFound(group_name.to_string()))?;
         group.members.insert(username.to_string());
@@ -92,18 +93,28 @@ impl UserDb {
     }
 
     pub fn get_user(&self, username: &str) -> Result<&User, UserError> {
-        self.users.get(username).ok_or_else(|| UserError::UserNotFound(username.to_string()))
+        self.users
+            .get(username)
+            .ok_or_else(|| UserError::UserNotFound(username.to_string()))
     }
 
     pub fn get_group(&self, name: &str) -> Result<&Group, UserError> {
-        self.groups.get(name).ok_or_else(|| UserError::GroupNotFound(name.to_string()))
+        self.groups
+            .get(name)
+            .ok_or_else(|| UserError::GroupNotFound(name.to_string()))
     }
 
-    pub fn user_count(&self) -> usize { self.users.len() }
-    pub fn group_count(&self) -> usize { self.groups.len() }
+    pub fn user_count(&self) -> usize {
+        self.users.len()
+    }
+    pub fn group_count(&self) -> usize {
+        self.groups.len()
+    }
 
     pub fn remove_user(&mut self, username: &str) -> Result<(), UserError> {
-        let user = self.users.remove(username)
+        let user = self
+            .users
+            .remove(username)
             .ok_or_else(|| UserError::UserNotFound(username.to_string()))?;
         // Remove from all groups
         for gname in &user.groups {
@@ -172,7 +183,10 @@ mod tests {
         db.add_user_to_group("carol", "devs").unwrap();
         db.remove_user("carol").unwrap();
         assert!(!db.get_group("devs").unwrap().members.contains("carol"));
-        assert!(matches!(db.get_user("carol"), Err(UserError::UserNotFound(_))));
+        assert!(matches!(
+            db.get_user("carol"),
+            Err(UserError::UserNotFound(_))
+        ));
     }
 
     // Arrange: empty username
@@ -202,6 +216,9 @@ mod tests {
     fn test_duplicate_group_rejected_aaa() {
         let mut db = UserDb::new();
         db.add_group(group("devs", 200)).unwrap();
-        assert!(matches!(db.add_group(group("devs", 201)), Err(UserError::DuplicateGroup(_))));
+        assert!(matches!(
+            db.add_group(group("devs", 201)),
+            Err(UserError::DuplicateGroup(_))
+        ));
     }
 }
