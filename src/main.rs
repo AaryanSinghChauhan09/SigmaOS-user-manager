@@ -20,7 +20,9 @@ fn state_path() -> PathBuf {
     let base = env::var_os("XDG_STATE_HOME")
         .map(PathBuf::from)
         .unwrap_or_else(|| {
-            let mut p = env::var_os("HOME").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("/tmp"));
+            let mut p = env::var_os("HOME")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| PathBuf::from("/tmp"));
             p.push(".local/state");
             p
         });
@@ -114,7 +116,9 @@ fn main() {
             }
             "user-add" => {
                 if args.len() < 3 {
-                    return Err("usage: sigma-user user-add <name> <uid> [--shell S] [--home H]".into());
+                    return Err(
+                        "usage: sigma-user user-add <name> <uid> [--shell S] [--home H]".into(),
+                    );
                 }
                 let uid: u32 = args[2].parse().map_err(|_| "invalid uid".to_string())?;
                 let mut shell = "/bin/sh".to_string();
@@ -169,7 +173,8 @@ fn main() {
                 if args.len() != 3 {
                     return Err("usage: sigma-user join <user> <group>".into());
                 }
-                db.add_user_to_group(&args[1], &args[2]).map_err(|e| e.to_string())?;
+                db.add_user_to_group(&args[1], &args[2])
+                    .map_err(|e| e.to_string())?;
                 save(&db)?;
                 println!("{} joined {}", args[1], args[2]);
             }
@@ -193,7 +198,11 @@ fn main() {
                     }
                 } else {
                     let u = db.get_user(&args[1]).map_err(|e| e.to_string())?;
-                    println!("{}: {}", u.username, u.groups.iter().cloned().collect::<Vec<_>>().join(", "));
+                    println!(
+                        "{}: {}",
+                        u.username,
+                        u.groups.iter().cloned().collect::<Vec<_>>().join(", ")
+                    );
                 }
             }
             "status" => {
