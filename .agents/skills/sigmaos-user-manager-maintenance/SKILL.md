@@ -1,6 +1,6 @@
 ---
 name: sigmaos-user-manager-maintenance
-description: Maintain SigmaOS-user-manager (system): User and group management with capability-aware privilege model
+description: "Maintain SigmaOS-user-manager (system): User and group management with capability-aware privilege model"
 ---
 
 # SigmaOS-user-manager Maintenance & Parity Skill
