@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-user-manager` code, tests, manifests,
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Unspecified
+- **Test Evidence:** 6 cargo #[test] cases; see STATUS.md for verification evidence
+- **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ d51494e; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
