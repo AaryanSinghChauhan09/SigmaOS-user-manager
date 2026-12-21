@@ -4,7 +4,7 @@ User and group management with capability-aware privilege model
 
 ## Overview
 
-`SigmaOS-user-manager` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-user-manager` — User and group management with capability-aware privilege model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
