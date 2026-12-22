@@ -7,5 +7,9 @@ maintainer = "AaryanSinghChauhan09"
 license = "GPL-3.0-or-later"
 rolling = true
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-runtime-support"]
+
 [maturity]
 status = "implemented"
