@@ -5,6 +5,15 @@
 - Keep bidirectional sync between user.groups and group.members.
 - 6+ AAA tests minimum.
 
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
 ## Repository Skill
 
 - Read `.agents/skills/sigmaos-user-manager-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
