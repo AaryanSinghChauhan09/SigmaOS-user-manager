@@ -3,7 +3,7 @@ name = "sigmaos_user_manager"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS User Manager — user and group management with capability-aware privilege model"
+description = "User and group management with capability-aware privilege model"
 
 [lib]
 path = "src/lib.rs"
