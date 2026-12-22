@@ -8,7 +8,7 @@ SigmaOS-user-manager is a SigmaOS component. **Category:** system
 
 **Provides:** (none declared)
 
-**Depends on:** `SigmaOS-runtime-support`
+**Depends on:** (none)
 
 **License:** GPL-3.0-or-later · **Maturity:** Implemented
 
