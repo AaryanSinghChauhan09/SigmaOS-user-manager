@@ -9,7 +9,7 @@ rolling = true
 
 [contract]
 provides = []
-depends_on = ["SigmaOS-runtime-support"]
+depends_on = []
 
 [maturity]
 status = "Implemented"
