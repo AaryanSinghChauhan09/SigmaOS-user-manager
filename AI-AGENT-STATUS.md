@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~465 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync component contract and agent status (2026-12-22)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** docs: add Build & Test section to AGENTS.md (2026-12-23)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
