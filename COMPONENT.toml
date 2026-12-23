@@ -1,5 +1,5 @@
 [component]
-name = "user-manager"
+name = "SigmaOS-user-manager"
 version = "0.1.0"
 category = "system"
 description = "User and group management with capability-aware privilege model"
