@@ -1,9 +1,10 @@
 # SigmaOS-user-manager
 
 - **Description:** User and group management with capability-aware privilege model
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~465 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
+- **Depends on:** `SigmaOS-runtime-support`
 
 ## CLI
 
@@ -50,3 +51,7 @@ rather than hand-editing._
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+
+## Depends on
+
+- [SigmaOS-runtime-support](https://github.com/AaryanSinghChauhan09/SigmaOS-runtime-support) — declared dependency
