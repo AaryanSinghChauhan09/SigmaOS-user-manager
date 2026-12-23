@@ -20,8 +20,8 @@ Use this skill whenever modifying `SigmaOS-user-manager` code, tests, manifests,
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmausermanager" |
-| **Depends on** | None declared |
+| **Provides** | None declared |
+| **Depends on** | "SigmaOS-runtime-support" |
 
 ## 2. Current Status
 
