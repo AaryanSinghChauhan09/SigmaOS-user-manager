@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-user-manager"
 version = "0.1.0"
-category = "system"
+category = "System Services"
 description = "User and group management with capability-aware privilege model"
 maintainer = "AaryanSinghChauhan09"
 language = "rust"
