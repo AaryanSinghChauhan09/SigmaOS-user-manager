@@ -4,6 +4,7 @@ version = "0.1.0"
 category = "system"
 description = "User and group management with capability-aware privilege model"
 maintainer = "AaryanSinghChauhan09"
+language = "rust"
 license = "GPL-3.0-or-later"
 rolling = true
 
@@ -13,3 +14,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present (.github/workflows)"
