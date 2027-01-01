@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: User and group management with capability-aware privilege model
- User and group management with capability-aware privilege model
+ SigmaOS component: User and group management with capability-aware privilege model
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
