@@ -1,6 +1,7 @@
 ## SigmaOS-user-manager
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-user-manager — Development Plan
 - [user-manager_Wiki](user-manager_Wiki.md) — SigmaOS-user-manager Component Wiki
 
 ## Fleet
